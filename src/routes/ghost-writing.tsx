@@ -1,0 +1,2 @@
+import { createFileRoute, redirect } from '@tanstack/react-router';
+export const Route = createFileRoute('/ghost-writing')({ beforeLoad: () => { throw redirect({ to: '/ghostwriting', statusCode: 301 }); } });

@@ -1,0 +1,1820 @@
+{
+  "about-us": {
+    "name": "About Us",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/about-banner.png",
+            "alt": "About Us"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Who We Are"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our services are customized to meet the unique needs of every author. From editing and design to marketing and promotion, we provide solutions tailored to your goals and budget. To make publishing accessible for all, we also offer flexible payment options, including installment plans and royalty-based contracts."
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we are committed to excellence in every step of the publishing journey. We take pride in delivering professional, high-quality services that uphold the highest standards of the publishing industry."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/about-portrait.png",
+            "alt": "about-us-img-1"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Mission"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our authors always come first. We are dedicated to delivering a personalized publishing experience tailored to each client’s vision and goals."
+          },
+          {
+            "type": "heading",
+            "text": "Values"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our goal is to make the publishing process seamless and stress-free, allowing you to focus on what truly matters — your writing."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Get Started"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "What We Offer"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we provide a wide range of services to ensure your book is professionally crafted, published, and market-ready. Our experienced team handles every aspect of the publishing process — from editing, design, and printing to distribution — so you can focus on what you do best: writing."
+          },
+          {
+            "type": "text",
+            "text": "Whether you bring a complete manuscript or just an idea, our expert writing and ghostwriting services can help bring your story to life. In today’s digital age, e-books are a vital part of any successful publishing strategy, and we specialize in professional e-book publishing alongside traditional self-publishing. With our editing, design, printing, distribution, writing, ghostwriting, e-book publishing, and self-publishing services, we’re here to turn your vision into a published reality."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta-wide.webp",
+            "alt": "About Us"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/icon-1.png",
+            "alt": "About Us"
+          },
+          {
+            "type": "heading",
+            "text": "Professional Editing"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our skilled editors refine manuscripts, novels, and all types of written works with precision. We provide copyediting, line editing, and developmental editing to ensure your work is polished, proofread, and ready for publication."
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/icon-3.png",
+            "alt": "About Us"
+          },
+          {
+            "type": "heading",
+            "text": "Bespoke Design"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we understand the power of great design in capturing readers’ attention. Our custom book cover and interior design services ensure your book stands out and shines in a competitive market."
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/icon-2.png",
+            "alt": "About Us"
+          },
+          {
+            "type": "heading",
+            "text": "Marketing and promotion"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we craft tailored marketing strategies to help your book stand out and succeed across any genre."
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/icon-4.png",
+            "alt": "About Us"
+          },
+          {
+            "type": "heading",
+            "text": "Print-on-Demand"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we make it simple to order high-quality printed copies of your book — without the hassle of managing inventory or handling shipping and fulfillment."
+          }
+        ]
+      }
+    ]
+  },
+  "contact-us": {
+    "name": "Contact Us",
+    "blocks": [
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Get in Touch With Us"
+          },
+          {
+            "type": "text",
+            "text": "Are you looking for a professional publishing service? We are delighted to hear from you and to assist you in realizing your book publishing dreams."
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "Contact Us Now"
+          },
+          {
+            "type": "heading",
+            "text": "It’s Time to Publish Your Own Book!"
+          },
+          {
+            "type": "text",
+            "text": "Our Phone"
+          },
+          {
+            "type": "text",
+            "text": "+1(332)-297-8582"
+          },
+          {
+            "type": "text",
+            "text": "Our Email"
+          },
+          {
+            "type": "text",
+            "text": "info@newyorksbestpublisher.com"
+          },
+          {
+            "type": "text",
+            "text": "Address"
+          },
+          {
+            "type": "text",
+            "text": "4102, 12th St, Long Island City, NY, 11101"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Selected Contact"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Have a project in mind? Let’s get to work."
+          }
+        ]
+      }
+    ]
+  },
+  "amazon-publishing": {
+    "name": "Amazon Publishing",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/amazon.png",
+            "alt": "Amazon Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-marquee.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes * BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes *"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/ghostwriting.png",
+            "alt": "Amazon Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Top Amazon Book Publishing Services!"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Affordable Amazon Self-Publishing Company in the USA"
+          },
+          {
+            "type": "text",
+            "text": "Looking for the best Amazon book publishing services in the USA? At New York’s Best Publisher, we help authors unlock the full potential of their books with professional Amazon KDP publishing solutions. Our expert team is dedicated to guiding you through every step—making self-publishing simple, affordable, and effective."
+          },
+          {
+            "type": "text",
+            "text": "We provide global digital distribution, ensuring your book reaches readers worldwide. Whether you’re an established author or just beginning your journey, our custom eBook publishing services are designed to help you achieve your ambitions and elevate your literary legacy."
+          },
+          {
+            "type": "text",
+            "text": "With New York’s Best Publisher, you don’t just publish—you grow, outshine, and succeed."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Publish Your Book Now !"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta.png",
+            "alt": "Amazon Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Top Amazon Book Publishing Services!"
+          },
+          {
+            "type": "heading",
+            "text": "Aspire to outshine in the Amazon book publishing industry?"
+          },
+          {
+            "type": "text",
+            "text": "Collaborate with the Experts. Partner with New York’s Best Publisher, where our team of creative professionals is dedicated to elevating your book, boosting your reach, and showing you what true publishing success looks like. Collaborate with the best team of creative-heads in town and make your weekend a memorable one by introducing people like you to, what exactly is hustle."
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "We Are the Best-in-Town Amazon Book Publishers for Hire!"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "At New York’s Best Publisher, we believe every book deserves to shine. With Amazon Kindle being one of the top platforms for authors, our global team of publishing professionals ensures your book stands out, connects with readers worldwide, and is delivered with the highest quality and consistency. Your Success, Our Commitment With experience supporting over 150 authors in their publishing journey, our creative team is dedicated to helping you achieve the recognition you deserve. No one reaches success alone—partner with New York’s Best Publisher and let expert guidance take your book to the next level. We have a team of creative heads who have served with more than 150 authors publishing their books. Nobody wins in this world alone, everybody at a certain needs expert assistance to make it to the level that they desire to reach.With creativity, precision, and industry expertise, our team elevates your author persona and helps transform your vision into a masterpiece that resonates with readers worldwide. From navigating publishing complexities to refining your manuscript, we ensure your literary journey is aligned with lasting success. In a world full of noise, let us help you publish something truly worth readers’ attention and time."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/book-stack.png",
+            "alt": "Amazon Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/discount.webp",
+            "alt": "Amazon Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Affordable Yet Professional Amazon Book Publishers Online!"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our expert publishing team handles every step of the process with professionalism and care. We’re dedicated to helping you build your literary legacy and ensuring your book gets the recognition it deserves."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/story.webp",
+            "alt": "Amazon Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Custom Amazon Self-Publishing Services in the USA"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "Amazon self-publishing is one of the easiest ways to share your story with the world—but managing the process can be overwhelming. At New York’s Best Publisher, we take care of the complexities so you can focus on your craft while we elevate your author persona and expand your reach."
+          },
+          {
+            "type": "text",
+            "text": "📖 Self-Publishing"
+          },
+          {
+            "type": "text",
+            "text": "💻 eBook Publishing for Hire"
+          },
+          {
+            "type": "text",
+            "text": "⭐ Amazon Publishing Experts"
+          },
+          {
+            "type": "text",
+            "text": "📚 Amazon Kindle Publishing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Testimonials"
+          },
+          {
+            "type": "text",
+            "text": "Our clients entrust their aspirations to us, and we work hard to make them come true. Take it from our customers:"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-testimonials-cards.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "text",
+            "text": "“New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard “New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard"
+          }
+        ]
+      }
+    ]
+  },
+  "book-cover-designing": {
+    "name": "Book Cover Designing",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/covers/brand.jpg",
+            "alt": "Sky-high standards your brand deserves — A Thousand Almosts cover design"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-marquee.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes * BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes *"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/ghostwriting.png",
+            "alt": "Book Cover Designing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "USA Book Cover Designers – Creative Yet Affordable"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Professional Book Cover Design Services by New York’s Best Publisher"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we collaborate with some of the finest book cover designers in the USA to deliver stunning, custom designs that capture your vision and captivate readers at first glance. Our creative team takes the time to understand your aspirations, ensuring each design reflects your story and strengthens your literary legacy."
+          },
+          {
+            "type": "text",
+            "text": "A powerful book cover isn’t optional—it’s essential. While finding designers online may be easy, discovering true professionals who understand your creative vision is rare. That’s why we provide expert, affordable, and tailored book cover design services to help your work stand out in a competitive market."
+          },
+          {
+            "type": "text",
+            "text": "From print to eBook covers, our designers are dedicated to enhancing your author journey with designs that leave a lasting impression. Partner with New York’s Best Publisher and let us serve your legacy with excellence."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Publish Your Book Now !"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta.png",
+            "alt": "Book Cover Designing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Hire a Creative Book Cover Artist Near You!"
+          },
+          {
+            "type": "text",
+            "text": "Professional Online Book Cover Designers at Your Service"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we work tirelessly to understand your vision and deliver custom book cover designs that truly reflect your story. Our expert designers provide top-tier services to ensure your book captures attention and leaves a lasting impression."
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "What Does a Custom Book Cover Design Do for Your Book?"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "What Does a Custom Book Cover Design Do for Your Book? A professional book cover designer has the expertise to understand your aspirations and picturize multiple elements for your custom book cover to serve your book with a tempting creative touch. Hire creative book cover designers and elevate the appearance of your literature piece.end=\"675\">With creativity, precision, and industry expertise, our team elevates your author persona and helps transform your vision into a masterpiece that resonates with readers worldwide. From navigating publishing complexities to refining your manuscript, we ensure your literary journey is aligned with lasting success. In a world full of noise, let us help you publish something truly worth readers’ attention and time."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/book-stack.png",
+            "alt": "Book Cover Designing"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/discount.webp",
+            "alt": "Book Cover Designing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Turn Your Book Into a Literary Masterpiece with Custom Cover Design Services in the USA!"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we bring your vision to life with stunning book cover designs that not only inspire readers but also help you generate the revenue that fuels your author journey."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/story.webp",
+            "alt": "Book Cover Designing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Online Book Cover Design Company"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "Trust New York’s Best Publisher to elevate your literary legacy with expert book cover design services. We recognize the true worth of your work and enhance it with creative, professional, and impactful designs that leave a lasting impression."
+          },
+          {
+            "type": "text",
+            "text": "✨ Creative Yet Affordable"
+          },
+          {
+            "type": "text",
+            "text": "🎨 Expert Designers"
+          },
+          {
+            "type": "text",
+            "text": "🚀 Uplifting Presence"
+          },
+          {
+            "type": "text",
+            "text": "📖 Top Book Covers"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Testimonials"
+          },
+          {
+            "type": "text",
+            "text": "Our clients entrust their aspirations to us, and we work hard to make them come true. Take it from our customers:"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-testimonials-cards.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "text",
+            "text": "“New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard “New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard"
+          }
+        ]
+      }
+    ]
+  },
+  "ebook-writing": {
+    "name": "eBook Writing",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/covers/imagination.jpg",
+            "alt": "From imagination to reality — Kingdom of Hollow Light, A Thousand Almosts, and Shadows Don't Lie"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-marquee.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes * BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes *"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/ghostwriting.png",
+            "alt": "eBook Writing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Affordable eBook Writers"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Professional eBook Ghostwriting Services"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we help authors elevate their journey and reach a wider audience with expertly crafted digital books. Our customized eBook writing services are designed to bring your vision to life while ensuring your work resonates with readers globally."
+          },
+          {
+            "type": "text",
+            "text": "With a team of highly experienced eBook writers, we provide industry expertise, creativity, and precision to deliver professional, audience-focused eBooks. From ghostwriting to publishing, we guarantee top-quality content, timely delivery, and a seamless author experience."
+          },
+          {
+            "type": "text",
+            "text": "Partner with New York’s Best Publisher to achieve excellence, embrace the latest publishing trends, and outshine in the digital book industry."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Publish Your Book Now !"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta.png",
+            "alt": "eBook Writing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Best eBook Publishers for Hire"
+          },
+          {
+            "type": "heading",
+            "text": "Achieve Your Dreams, Hire Online Book Writers!"
+          },
+          {
+            "type": "text",
+            "text": "Achieve your author dreams with New York’s Best Publisher. Hire professional eBook writers dedicated to taking your manuscript to the next level of excellence."
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "#1 eBook Company in the USA – Elevating Your Author Journey"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "At New York’s Best Publisher, we specialize in professional eBook writing services designed to meet your unique needs and enhance your author persona. In today’s digital-first world, readers demand engaging and high-quality eBooks—and our expert writers are here to make sure your work stands out. From concept to completion, our online eBook writers provide creative yet professional assistance, helping you navigate the publishing landscape with ease. With us, your manuscript is transformed into a captivating eBook that attracts the right audience and resonates globally. Partner with New York’s Best Publisher and take your literary journey to the next level.With creativity, precision, and industry expertise, our team elevates your author persona and helps transform your vision into a masterpiece that resonates with readers worldwide. From navigating publishing complexities to refining your manuscript, we ensure your literary journey is aligned with lasting success. In a world full of noise, let us help you publish something truly worth readers’ attention and time."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/book-stack.png",
+            "alt": "eBook Writing"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/discount.webp",
+            "alt": "eBook Writing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Why Choose New York’s Best Publisher eBook Writers?"
+          },
+          {
+            "type": "text",
+            "text": "Our team of expert eBook writers goes beyond delivering services—we provide professional guidance and support that enrich your knowledge while bringing your vision to life."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/story.webp",
+            "alt": "eBook Writing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Expert eBook Writing Company Near You!"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "New York’s Best Publisher brings together a team of professional eBook writers dedicated to delivering top-quality services with expert guidance every step of the way."
+          },
+          {
+            "type": "text",
+            "text": "Our Services Include:"
+          },
+          {
+            "type": "text",
+            "text": "Global Distribution"
+          },
+          {
+            "type": "text",
+            "text": "Global Distribution"
+          },
+          {
+            "type": "text",
+            "text": "Digital Book Creation"
+          },
+          {
+            "type": "text",
+            "text": "Digital Book Creation"
+          },
+          {
+            "type": "text",
+            "text": "Best Author Solutions"
+          },
+          {
+            "type": "text",
+            "text": "Best Author Solutions"
+          },
+          {
+            "type": "text",
+            "text": "Side-by-Side Progression"
+          },
+          {
+            "type": "text",
+            "text": "Side-by-Side Progression"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Testimonials"
+          },
+          {
+            "type": "text",
+            "text": "Our clients entrust their aspirations to us, and we work hard to make them come true. Take it from our customers:"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-testimonials-cards.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "text",
+            "text": "“New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard “New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard"
+          }
+        ]
+      }
+    ]
+  },
+  "ghostwriting": {
+    "name": "Ghostwriting",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/covers/peak.jpg",
+            "alt": "Ready to reach your peak — The Devil's Informant"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-marquee.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes * BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes *"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/ghostwriting.png",
+            "alt": "Ghostwriting"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Best Ghostwriters for Hire"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Elevate your literary legacy with New York’s Best Publisher—your trusted ghostwriting agency."
+          },
+          {
+            "type": "text",
+            "text": "If you aspire to make a lasting impact through your words, our custom ghostwriting services are designed to bring your vision to life. With a team of skilled professionals, we help you overcome challenges, refine your ideas, and create a manuscript that truly reflects your voice."
+          },
+          {
+            "type": "text",
+            "text": "Collaborate with expert ghostwriters who follow industry-leading standards and work closely with you to ensure your book not only resonates with readers but also strengthens your author persona."
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our mission is to simplify your ghostwriting journey and deliver results that inspire, empower, and endure."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Publish Your Book Now !"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta.png",
+            "alt": "Ghostwriting"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Professional Ghostwriting Services by New York’s Best Publisher"
+          },
+          {
+            "type": "heading",
+            "text": "Elevate your writing journey with the finest ghostwriters in the industry."
+          },
+          {
+            "type": "text",
+            "text": "New York’s Best Publisher offers expert ghostwriting to bring your vision to life. Our team ensures your manuscript meets industry standards and stands out in the publishing world. Partner with us to make your words shine."
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "What New York’s Best Publisher Ghostwriting Services Can Do for You"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "At New York’s Best Publisher, we understand that no author achieves greatness alone. Every step of your publishing journey deserves expert guidance, and that’s where our professional ghostwriters come in. With creativity, precision, and industry expertise, our team elevates your author persona and helps transform your vision into a masterpiece that resonates with readers worldwide. From navigating publishing complexities to refining your manuscript, we ensure your literary journey is aligned with lasting success. In a world full of noise, let us help you publish something truly worth readers’ attention and time."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/book-stack.png",
+            "alt": "Ghostwriting"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/discount.webp",
+            "alt": "Ghostwriting"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Looking for Expert Ghostwriters to Bring Your Vision to Life?"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we offer tailored ghostwriting services designed to help you craft a lasting legacy. Collaborate with our professional team and create work that inspires readers with excellence and impact."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/story.webp",
+            "alt": "Ghostwriting"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Affordable & Professional Ghostwriting Services Online"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "New York’s Best Publisher is a trusted ghostwriting partner dedicated to simplifying the process for authors worldwide. Our team enhances your manuscript with professional excellence, ensuring your literary work leaves a lasting mark"
+          },
+          {
+            "type": "text",
+            "text": "Our Process Includes:"
+          },
+          {
+            "type": "text",
+            "text": "Compiling Relevant Information"
+          },
+          {
+            "type": "text",
+            "text": "Compiling Relevant Information"
+          },
+          {
+            "type": "text",
+            "text": "Drafting"
+          },
+          {
+            "type": "text",
+            "text": "Drafting"
+          },
+          {
+            "type": "text",
+            "text": "Draft-Wise Approvals"
+          },
+          {
+            "type": "text",
+            "text": "Draft-Wise Approvals"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Testimonials"
+          },
+          {
+            "type": "text",
+            "text": "Our clients entrust their aspirations to us, and we work hard to make them come true. Take it from our customers:"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-testimonials-cards.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "text",
+            "text": "“New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard “New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard"
+          }
+        ]
+      }
+    ]
+  },
+  "marketing": {
+    "name": "Marketing",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/covers/prestige.jpg",
+            "alt": "Your story deserves the best-seller treatment"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-marquee.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes * BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes *"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/ghostwriting.png",
+            "alt": "Marketing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Promote Your Book Globally with New York’s Best Publisher"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Choose Professional Online Book Marketing Services."
+          },
+          {
+            "type": "text",
+            "text": "Publishing your book is just the beginning—real success comes with strategic promotion. At New York’s Best Publisher, our expert book marketers know how to elevate your author brand, increase visibility, and drive meaningful sales."
+          },
+          {
+            "type": "text",
+            "text": "We provide affordable yet result-driven book marketing solutions, designed to connect your work with the right audience worldwide. With proven strategies and a dedicated team, we’ve helped countless authors boost revenue and capture the attention of readers everywhere."
+          },
+          {
+            "type": "text",
+            "text": "Your imagination deserves to be celebrated. Partner with New York’s Best Publisher and let us bring your vision to life through powerful, professional book promotion."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Publish Your Book Now !"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta.png",
+            "alt": "Marketing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Looking for the #1 Book Marketing Company?"
+          },
+          {
+            "type": "heading",
+            "text": "Elevate your author journey with New York’s Best Publisher."
+          },
+          {
+            "type": "text",
+            "text": "Work with expert U.S.-based book marketers dedicated to boosting your royalties and maximizing your book’s success."
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Need Self-Published Book Advertising Services?"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "At New York’s Best Publisher, we go beyond ordinary book promotion. Our mission is to help self-published authors not only boost conversions but also attract the right audience with impactful marketing strategies. We focus on elevating your literary legacy, building a loyal community of readers who truly connect with your stories and experiences. With a dedicated team of expert book marketers, we provide professional yet affordable services designed to strengthen your author journey. Let us help you create meaningful bonds with your audience and position your book for long-term success in the publishing world. Authors Book Publishing is a team that is dedicated to serving your literary legacy with the support that every author desires. An affordable book marketing agency that will enhance your author journey with industry-standard expertise.With creativity, precision, and industry expertise, our team elevates your author persona and helps transform your vision into a masterpiece that resonates with readers worldwide. From navigating publishing complexities to refining your manuscript, we ensure your literary journey is aligned with lasting success. In a world full of noise, let us help you publish something truly worth readers’ attention and time."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/book-stack.png",
+            "alt": "Marketing"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/discount.webp",
+            "alt": "Marketing"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Connect With New York’s Best Publisher!"
+          },
+          {
+            "type": "text",
+            "text": "Unleash your book’s full potential and elevate your literary journey with industry-leading professionals who craft powerful marketing strategies designed to maximize your reach and boost conversions."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/story.webp",
+            "alt": "Marketing"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Online Book Advertising Services in the USA!"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we specialize in powerful book promotion strategies designed to bring your author persona to life and take your literary legacy to the next level."
+          },
+          {
+            "type": "text",
+            "text": "📖 Amazon PPC"
+          },
+          {
+            "type": "text",
+            "text": "📢 Social Media Marketing"
+          },
+          {
+            "type": "text",
+            "text": "🌐 Author Websites"
+          },
+          {
+            "type": "text",
+            "text": "🚀 Book Promotions"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Testimonials"
+          },
+          {
+            "type": "text",
+            "text": "Our clients entrust their aspirations to us, and we work hard to make them come true. Take it from our customers:"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-testimonials-cards.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "text",
+            "text": "“New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard “New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard"
+          }
+        ]
+      }
+    ]
+  },
+  "web-design": {
+    "name": "Web Design",
+    "blocks": [
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/web.png",
+            "alt": "Web Design"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-marquee.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes * BBC * The New York Times * Esquire * Los Angeles Times * NBC * Forbes *"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/ghostwriting.png",
+            "alt": "Web Design"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Top-Notch Author Website Company!"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Expert Author Website Designers in the USA"
+          },
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, we help authors bring their vision to life with custom website designs tailored to showcase their literary journey. Our mission is to ensure your book reaches the right audience, builds a strong community online, and supports your overall marketing goals."
+          },
+          {
+            "type": "text",
+            "text": "We are more than just a design agency—we’re your partners in success. From ghostwriting support to professional author websites, our experienced team is dedicated to simplifying your journey and enhancing your author persona with industry-leading expertise."
+          },
+          {
+            "type": "text",
+            "text": "Outshine the literary world by focusing on your craft while we provide the professional tools and support you need to strategize, grow, and succeed. With New York’s Best Publisher, your legacy is our priority."
+          }
+        ]
+      },
+      {
+        "kind": "button.default",
+        "items": [
+          {
+            "type": "link",
+            "text": "Publish Your Book Now !"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/cta.png",
+            "alt": "Web Design"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Boost Your Revenue with an Online Sales Portal"
+          },
+          {
+            "type": "heading",
+            "text": "Custom Website Design for Authors!"
+          },
+          {
+            "type": "text",
+            "text": "Partner with New York’s Best Publisher and work with expert author web designers who create custom websites built to deliver an exceptional customer experience while helping you grow your book sales."
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Top Author Website Design Services in the USA!"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "A custom author website goes beyond design—it enhances reader engagement, boosts your book sales, and helps you share exclusive content that keeps your audience hooked. With New York’s Best Publisher, you can create a lasting impression on readers worldwide while building a stronger author brand. As a trusted author web design company, we understand the importance of security and confidentiality. That’s why our expert designers ensure your website is fully encrypted, giving your readers complete confidence when purchasing your literary work. Partner with New York’s Best Publisher and let us design a professional, secure, and captivating platform for your author journey."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/book-stack.png",
+            "alt": "Web Design"
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/pages/discount.webp",
+            "alt": "Web Design"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Best Author Website Design Services!"
+          },
+          {
+            "type": "text",
+            "text": "Sign up with New York’s Best Publisher and work with a dedicated team committed to supporting your journey, enhancing your online presence, and contributing to your literary legacy with lasting impact."
+          }
+        ]
+      },
+      {
+        "kind": "image.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/story.webp",
+            "alt": "Web Design"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-heading.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Best Author Website Design Services!"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "text",
+            "text": "At New York’s Best Publisher, our team of professional web designers builds customized author websites packed with powerful features to ensure your author persona stands out in the publishing world."
+          },
+          {
+            "type": "text",
+            "text": "💻 Online Sales Portals"
+          },
+          {
+            "type": "text",
+            "text": "🔒 Confidential & Secure"
+          },
+          {
+            "type": "text",
+            "text": "🔐 End-to-End Encryption"
+          },
+          {
+            "type": "text",
+            "text": "🎨 Customized Author Websites"
+          }
+        ]
+      },
+      {
+        "kind": "text-editor.default",
+        "items": [
+          {
+            "type": "heading",
+            "text": "Testimonials"
+          },
+          {
+            "type": "text",
+            "text": "Our clients entrust their aspirations to us, and we work hard to make them come true. Take it from our customers:"
+          }
+        ]
+      },
+      {
+        "kind": "geekfolio-testimonials-cards.default",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-1.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-2.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-3.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "image",
+            "src": "/images/avatars/author-4.png",
+            "alt": "avatar"
+          },
+          {
+            "type": "text",
+            "text": "“New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard “New York’s Best Publisher is truly the top publishing team in the USA. They helped me turn my aspirations into reality with their simple and smooth publishing process.” Louis C. McKinnon “My book was polished and perfected by expert proofreaders at New York’s Best Publisher. They made my publishing journey effortless by guiding me through every step with ease.” Edward L. Berman “Working with New York’s Best Publisher was seamless. They made the entire publishing process simple and stress-free.” Sarah T. Williams “From editing to publishing, New York’s Best Publisher delivered excellence with professionalism and care.” Olivia M. Howard"
+          }
+        ]
+      }
+    ]
+  }
+}
