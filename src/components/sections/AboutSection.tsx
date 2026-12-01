@@ -21,7 +21,7 @@ export function AboutSection() {
             <h2 className="mt-6 max-w-3xl font-display text-5xl leading-[0.95] md:text-6xl">Professional Book Publishing Services <em className="text-gold-gradient">Online.</em></h2>
           </FadeUp>
           <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 lg:col-span-5">
-            {[["100+", "Authors published"], ["6", "Core services"], ["24/7", "Author support"], ["NYC", "Based & proud"]].map(([n, l]) => (
+            {[["1000+", "Authors published"], ["20+", "Core services"], ["24/7", "Author support"], ["NYC", "Based & proud"]].map(([n, l]) => (
               <div key={l} className="border-t border-border pt-4">
                 <p className="font-display text-4xl text-primary">{n}</p>
                 <p className="text-sm text-muted-foreground">{l}</p>
@@ -31,7 +31,7 @@ export function AboutSection() {
         </div>
         <div className="mt-14 grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <FadeUp>
-            <img src="/images/story.webp" alt="Published titles Imperfect Lives and Golden Moments" className="w-full" />
+            <img src="/images/story.webp" alt="Published titles A Sky Without Edges and Whispers Beneath the Lighthouse" className="w-full" />
           </FadeUp>
           <FadeUp delay={0.15} className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p className="font-display text-2xl leading-snug text-foreground first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-8xl first-letter:leading-[0.8] first-letter:text-primary">

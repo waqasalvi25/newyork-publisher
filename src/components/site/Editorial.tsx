@@ -30,7 +30,7 @@ export function PageShell({ children }: { children: ReactNode }) {
 export function Masthead({ title, number, children }: { title: string; number: string; children?: ReactNode }) {
   return <section className="editorial-masthead">
     <div className="editorial-container">
-      <Enter><div className="mb-8 flex items-center justify-between border-b border-border pb-5 text-xs uppercase text-primary"><Link to="/" className="inline-flex items-center gap-2"><img src="/images/logo-mark.png" alt="" className="h-8 w-8 rounded-full bg-white object-contain" />New York’s Best Publisher</Link><span>{number}</span></div></Enter>
+      <Enter><div className="mb-8 flex items-center justify-between border-b border-border pb-5 text-xs uppercase text-primary"><Link to="/" className="inline-flex items-center gap-2"><img src="/images/logo-3d.png" alt="" className="h-11 w-11 object-contain" />New York’s Best Publisher</Link><span>{number}</span></div></Enter>
       <Enter><h1 className="editorial-title">{title}</h1></Enter>
       {children}
     </div>
@@ -45,6 +45,6 @@ function OriginalFooter() {
   return <footer className="original-footer"><div className="editorial-container grid gap-10 md:grid-cols-3">
     <div><h2>Services</h2>{serviceLinks.map(s => <Link key={s.slug} to={s.to}>{s.name}</Link>)}</div>
     <div><h2>Say Hello</h2><a href="tel:+13322978582">+1(332) 297-8582</a><a href="mailto:info@newyorksbestpublisher.com">info@newyorksbestpublisher.com</a><p className="mt-4">4102, 12th St, Long Island City, NY, 11101</p></div>
-    <div><Link to="/" className="inline-flex items-center gap-3 font-display text-3xl text-foreground"><img src="/images/logo-square.png" alt="" className="h-16 w-16 object-contain" />New York’s<br /><em className="text-primary">Best Publisher</em></Link><div className="mt-6 flex gap-4"><Link to="/about-us">About</Link><Link to="/services">Services</Link><Link to="/contact-us">Contact Us</Link></div></div>
+    <div><Link to="/" className="inline-flex items-center gap-3 font-display text-3xl text-foreground"><img src="/images/logo-3d.png" alt="" className="h-20 w-20 object-contain" />New York’s<br /><em className="text-primary">Best Publisher</em></Link><div className="mt-6 flex gap-4"><Link to="/about-us">About</Link><Link to="/services">Services</Link><Link to="/contact-us">Contact Us</Link></div></div>
   </div><div className="editorial-container mt-12 border-t border-border py-6 text-xs text-muted-foreground">©2025 New York’s Book Publisher. All Rights Reserved</div></footer>;
 }

@@ -44,7 +44,7 @@ export function ServicesSection() {
             <p className="text-xs uppercase tracking-[0.4em] text-primary">Chapter II — The Services</p>
             <h2 className="mt-4 font-display text-5xl md:text-7xl">Expert Publishing Solutions <em className="text-gold-gradient">for Every Author</em></h2>
           </div>
-          <img src="/images/cta.png" alt="Tablet editions of Sustainability Management Gold Book and Born in Dusk" className="hidden w-64 shrink-0 lg:block" />
+          <img src="/images/cta.png" alt="Tablet editions with The Memory Cell by David Jordan on the front covers" className="hidden w-64 shrink-0 lg:block" />
         </div>
         <motion.div style={{ x }} className="hidden gap-8 pl-8 lg:flex lg:pl-[max(2rem,calc((100vw-1800px)/2+2rem))]">
           {landingServices.map((s) => <ServiceCard key={s.n} s={s} />)}

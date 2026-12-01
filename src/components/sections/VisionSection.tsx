@@ -12,7 +12,7 @@ export function VisionSection() {
       <div className="mx-auto grid max-w-[1800px] items-center gap-16 px-6 lg:grid-cols-2">
         <motion.div style={{ rotate }} className="relative mx-auto w-full max-w-xl">
           <div className="overflow-hidden rounded-[2rem] bg-ink p-6 shadow-2xl">
-            <img src="/images/book-stack.png" alt="Adam and Eve, This Age — a title published with New York's Best Publisher" className="w-full object-contain" />
+            <img src="/images/book-stack.png" alt="The Memory Cell by David Jordan and Kingdom of Hollow Light by Rowan Blackthorn" className="w-full object-contain" />
           </div>
         </motion.div>
         <div>
