@@ -50,8 +50,8 @@ export function HeroSection() {
 
         <motion.div style={{ rotateX: rx, rotateY: ry }} className="relative h-[520px] [perspective:1200px] lg:h-[760px]">
           <img src="/images/logo-3d.png" alt="New York's Best Publisher" className="absolute left-1/2 top-0 z-30 h-40 w-40 -translate-x-1/2 object-contain drop-shadow-2xl lg:h-56 lg:w-56" />
-          <motion.img style={{ y: y1 }} src="/images/home-books.webp" alt="The Midnight Protocol by Victor Hale, published for Amazon Kindle and Barnes & Noble" className="absolute left-0 top-28 z-10 w-[82%] drop-shadow-2xl" />
-          <motion.img style={{ y: y2 }} src="/images/book.webp" alt="Book mockup with Rewire Your Reality on the back and The Last Witness Sleeps on the front" className="absolute bottom-2 right-0 z-20 w-[46%] drop-shadow-2xl" />
+          <motion.img style={{ y: y1 }} src="/images/home-books.png" alt="The Midnight Protocol by Victor Hale, published for Amazon Kindle and Barnes & Noble" className="absolute left-0 top-28 z-10 w-[82%] drop-shadow-2xl" />
+          <motion.img style={{ y: y2 }} src="/images/book.png" alt="Book mockup with Rewire Your Reality on the back and The Last Witness Sleeps on the front" className="absolute bottom-2 right-0 z-20 w-[46%] drop-shadow-2xl" />
           <div className="glass absolute bottom-[8%] left-0 z-40 rounded-2xl px-5 py-4">
             <p className="text-xs uppercase tracking-widest text-muted-foreground">Now on Amazon</p>
             <p className="font-display text-xl">★★★★★ <span className="text-primary">4.9</span></p>
